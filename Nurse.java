@@ -1,0 +1,1 @@
+public class Nurse  extends Staff { public Nurse (String id,String n,String u,String p){ super(id,n,u,p);} }

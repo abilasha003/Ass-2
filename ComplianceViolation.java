@@ -1,0 +1,1 @@
+public class ComplianceViolation extends RuntimeException { public ComplianceViolation(String m){ super(m);} }
